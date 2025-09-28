@@ -1,6 +1,8 @@
 import telebot # библиотека telebot
 from config import token # импорт токена
 
+#sjdhfbjdsgb
+
 bot = telebot.TeleBot(token) 
 
 @bot.message_handler(commands=['start'])
